@@ -3,7 +3,7 @@ Python Developer · Backend · React
 
 MCA student at SRM University, Chennai, building full-stack applications with Django and FastAPI, and small tools around retrieval-augmented generation (RAG). Looking for an entry-level Python Developer, Backend Developer or AI Application Developer role.
 
-📍 Chennai, Tamil Nadu · 📧 rudhranramesh@gmail.com · 💼 LinkedIn
+📍 Chennai, Tamil Nadu · 📧 rudhranramesh@gmail.com · 💼www.linkedin.com/in/rudhrapriyan-webprofile
 
 What I work with
 
