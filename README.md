@@ -1,47 +1,18 @@
-Rudhra Priyan R
-Python Developer · Backend · React
+# 💫 About Me:
+- 🔭 I'm currently working on **Seenly**, a LinkedIn profile and personal-branding platform built with React, FastAPI and MySQL. It covers a client portal, a small CRM dashboard, content approval workflows, and automated subscription reminders.<br><br>- 👥 I'm looking to collaborate on **open-source Python and React projects** — especially anything around RAG, LLM tooling, developer tools or clean full-stack starters. Happy to take on backend APIs, database design or frontend components.<br><br>- 🤝 I'm looking for help with **AWS deployment and system design** — getting a project from "runs on my laptop" to "runs reliably in production", and learning how to design services that hold up under real traffic.<br><br>- 🌱 I'm currently learning **AWS (EC2, S3, IAM, RDS, Lambda), system design fundamentals, and agentic AI patterns** like tool calling and multi-step orchestration — mostly by extending my own RAG project rather than only reading about it.<br><br>- 💬 Ask me about **Python, Django, FastAPI, React, MySQL/SQL, or building RAG systems with ChromaDB** — how retrieval changes an LLM's answer, why I split server state from UI state in React, or how I designed the vehicle-to-part schema in MotoSpare.<br><br>- ⚡ Fun fact: **I debug best with a cup of filter coffee and a walk** — the bug is usually three steps away from my desk.<br>
 
-MCA student at SRM University, Chennai, building full-stack applications with Django and FastAPI, and small tools around retrieval-augmented generation (RAG). Looking for an entry-level Python Developer, Backend Developer or AI Application Developer role.
 
-📍 Chennai, Tamil Nadu · 📧 rudhranramesh@gmail.com · 💼www.linkedin.com/in/rudhrapriyan-webprofile
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/rudhra_priyan) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/rudhrapriyan-webprofile) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Rudhra Priyan) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rudhranramesh@gmail.com) 
 
-What I work with
+# 💻 Tech Stack:
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![RxJS](https://img.shields.io/badge/rxjs-%23B7178C.svg?style=for-the-badge&logo=reactivex&logoColor=white) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=Rudhrapriyan&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=Rudhrapriyan&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Rudhrapriyan&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-| Area | Stack |
+---
+[![](https://komarev.com/ghpvc/?username=Rudhrapriyan&icon=0&color=0)](https://visitcount.itsvg.in)
 
-| Languages | Python, TypeScript, JavaScript, SQL |
-| Backend | Django (MVT, ORM), FastAPI, REST APIs, session-based auth |
-| Databases | MySQL — relational schema design, normalisation, foreign keys, indexing |
-| Frontend | React 19, React Router, TanStack Query, Axios, RxJS, Context API, HTML5, CSS3, Bootstrap 4 |
-| AI / LLM | RAG, ChromaDB vector search, Ollama, OpenAI-compatible APIs, context-grounded prompting |
-| Cloud & Tools | AWS (EC2, S3, IAM, RDS, Lambda — self-study), Git, Postman, Vite, Docker basics |
-
-Projects:-
-
-Seenly — LinkedIn Profile & Personal Branding Platform
-React FastAPI MySQL Docker
-
-Full-stack platform with a landing page, client portal and CRM dashboard covering users, enquiries, subscriptions and content. REST APIs in FastAPI for auth, profiles, posts, approval workflows, payments and referrals. MySQL via PyMySQL with SQL-based migrations, Bcrypt hashing and Cryptography-based encryption. Mailjet, WhatsApp Cloud API and Web Push notifications, with APScheduler handling automated approvals and subscription-expiry checks.
-
-MotoSpare — Automobile Spare Parts E-Commerce Platform
-Django MySQL Bootstrap
-
-E-commerce application on Django's Model-Template-View architecture. Relational MySQL schema for parts, vehicles, orders, users and inventory, with foreign keys linking vehicles to compatible parts. Inventory and order-status workflows through Django admin, session-based authentication for customers and administrators, responsive Bootstrap UI.
-
-RAG vs. No-RAG — LLM Response Comparison Tool
-Python ChromaDB Ollama
-
-Command-line tool that compares direct LLM answers with retrieval-augmented answers to the same question. Ingests JSON and Excel datasets, chunks records, stores them in ChromaDB for similarity search, and builds context-grounded prompts that flag when an answer is not present in the retrieved content. Supports local inference via Ollama and optional OpenAI-compatible APIs through environment configuration.
-
-React Concepts Playground — Interactive React Learning App
-React 19 TypeScript Vite
-
-Single-page app with 20 runnable demos covering components, props, state, hooks, context, routing, forms and lifecycle. React Router with lazy-loaded routes and Suspense, protected admin routes, TanStack Query and Axios against an in-browser mock server, RxJS observables, reusable custom hooks (useDebounce, useFetch, useLocalStorage), and a 35-question interview-prep section.
-
-Education
-Master of Computer Applications (MCA) — SRM University, Chennai · 2025–2027 · CGPA 8.0/10
-Bachelor of Computer Applications (BCA) — Hindustan University, Chennai · 2022–2025 · CGPA 7.3/10
-Coursework: Data Structures, Database Management Systems, Operating Systems, Computer Networks, Software Engineering.
-
-Interests
-Backend engineering · frontend development · retrieval-augmented generation · LLM applications · database design
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
