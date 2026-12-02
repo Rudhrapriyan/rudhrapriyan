@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/35728734/README.md)
+[README.md](https://github.com/user-attachments/files/35728786/README.md)
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Rudhra%20Priyan%20R&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Python%20Developer%20%7C%20Backend%20%26%20AI%20Application%20Developer&descAlignY=62&descSize=16" width="100%"/>
