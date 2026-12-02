@@ -1,6 +1,6 @@
-[README.md](https://github.com/user-attachments/files/35728786/README.md)
+[README.md](https://github.com/user-attachments/files/35729027/README.md)
 <div align="center">
-    
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Rudhra%20Priyan%20R&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Python%20Developer%20%7C%20Backend%20%26%20AI%20Application%20Developer&descAlignY=62&descSize=16" width="100%"/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Python+Developer+%7C+Backend+Engineer;Building+RAG+Apps+with+LLMs+%2B+ChromaDB;React+19+%2B+TypeScript+Enthusiast;MCA+Student+at+SRM+University)](https://git.io/typing-svg)
@@ -100,10 +100,10 @@ print(me.motto())
 <div align="center">
 
 <a href="https://github.com/Rudhrapriyan">
-  <img src="https://github-readme-stats.vercel.app/api?username=Rudhrapriyan&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10" width="49%"/>
+  <img src="https://github-readme-stats.shion.dev/api?username=Rudhrapriyan&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10" width="49%"/>
 </a>
 <a href="https://github.com/Rudhrapriyan">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rudhrapriyan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10" width="38%"/>
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Rudhrapriyan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10" width="38%"/>
 </a>
 
 </div>
@@ -120,7 +120,7 @@ print(me.motto())
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Rudhrapriyan&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" width="90%"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Rudhrapriyan&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" width="90%"/>
 
 </div>
 
@@ -128,7 +128,7 @@ print(me.motto())
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Rudhrapriyan&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4" width="100%"/>
+<img src="https://github-trophies.vercel.app/?username=Rudhrapriyan&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4" width="100%"/>
 
 </div>
 
