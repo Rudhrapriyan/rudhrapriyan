@@ -1,18 +1,111 @@
-# 💫 About Me:
-- 🔭 I'm currently working on **Seenly**, a LinkedIn profile and personal-branding platform built with React, FastAPI and MySQL. It covers a client portal, a small CRM dashboard, content approval workflows, and automated subscription reminders.<br><br>- 👥 I'm looking to collaborate on **open-source Python and React projects** — especially anything around RAG, LLM tooling, developer tools or clean full-stack starters. Happy to take on backend APIs, database design or frontend components.<br><br>- 🤝 I'm looking for help with **AWS deployment and system design** — getting a project from "runs on my laptop" to "runs reliably in production", and learning how to design services that hold up under real traffic.<br><br>- 🌱 I'm currently learning **AWS (EC2, S3, IAM, RDS, Lambda), system design fundamentals, and agentic AI patterns** like tool calling and multi-step orchestration — mostly by extending my own RAG project rather than only reading about it.<br><br>- 💬 Ask me about **Python, Django, FastAPI, React, MySQL/SQL, or building RAG systems with ChromaDB** — how retrieval changes an LLM's answer, why I split server state from UI state in React, or how I designed the vehicle-to-part schema in MotoSpare.<br><br>- ⚡ Fun fact: **I debug best with a cup of filter coffee and a walk** — the bug is usually three steps away from my desk.<br>
+ 
+ 
+ 
+
+🧑‍💻 About Me
+
+class RudhraPriyanR:
+    def __init__(self):
+        self.name = "Rudhra Priyan R"
+        self.location = "Chennai, Tamil Nadu, India"
+        self.degree = "MCA @ SRM University, Chennai (2025 - 2027)"
+        self.role = "Python Developer | React"
+
+        self.stack = {
+            "backend": ["Python", "Django", "FastAPI", "REST APIs"],
+            "frontend": ["React 19", "TypeScript", "JavaScript"],
+            "databases": ["MySQL", "ChromaDB"],
+            "cloud": ["AWS EC2", "AWS S3", "AWS IAM", "AWS RDS", "AWS Lambda"],
+        }
+
+        self.currently_learning = [
+            "Advanced RAG architectures & agentic workflows",
+            "AWS Lambda & serverless patterns",
+            "Docker multi-container orchestration",
+        ]
+
+        self.fun_fact = "I taught an LLM to say 'I don't know' instead of making things up — RAG > vibes."
+
+    def motto(self) -> str:
+        return "Ship it, measure it, improve it."
 
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/rudhra_priyan) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/rudhrapriyan-webprofile) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rudhranramesh@gmail.com) 
+me = RudhraPriyanR()
+print(me.motto())
+🛠️ Tech Stack
+Languages
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![RxJS](https://img.shields.io/badge/rxjs-%23B7178C.svg?style=for-the-badge&logo=reactivex&logoColor=white) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Rudhrapriyan&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Rudhrapriyan&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Rudhrapriyan&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+ 
+ 
+ 
 
----
-[![](https://komarev.com/ghpvc/?username=Rudhrapriyan&icon=0&color=0)](https://visitcount.itsvg.in)
+Frameworks & Libraries
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+AI / LLM
+
+ 
+ 
+
+Cloud & DevOps
+
+ 
+ 
+ 
+ 
+ 
+
+Databases
+
+ 
+
+Tools
+
+ 
+ 
+ 
+ 
+
+📊 GitHub Stats
+ 
+
+🔥 Streak Stats
+
+📈 Activity Graph
+
+🏆 Trophy Wall
+
+🧑‍💻 Project Experience
+Seenly — LinkedIn Profile & Personal Branding Platform · Full-Stack Build · Chennai, India
+RAG vs. No-RAG — LLM Response Comparison Tool · AI/LLM Project · Chennai, India
+MotoSpare — Automobile Spare Parts E-Commerce Platform · Full-Stack Build · Chennai, India
+React Concepts Playground — Interactive React Learning App · Frontend Project · Chennai, India
+🚀 Featured Projects
+Project	Stack	Highlights
+Seenly	React · FastAPI · MySQL · Docker	Full CRM + client portal with 5+ REST modules (auth, posts, approvals, payments, referrals); Mailjet, WhatsApp & Web Push notifications automated via APScheduler
+RAG vs. No-RAG	Python · ChromaDB · Ollama	CLI tool comparing direct vs. RAG-grounded LLM answers; retrieves top-3 matches via vector similarity search over JSON/Excel datasets
+MotoSpare	Django · MySQL · Bootstrap	5-entity relational schema (parts, vehicles, orders, users, inventory) with FK-linked compatibility and full inventory/order tracking
+🏅 Achievements
+Achievement	Details
+🎓	Strong Academic Standing	CGPA 8.0/10 in MCA @ SRM University, Chennai
+🚀	Shipped 4 Full-Stack Projects	Seenly, RAG vs. No-RAG, MotoSpare, and React Concepts Playground
+🧠	Built an End-to-End RAG Pipeline	ChromaDB vector search + context-grounded prompting across local (Ollama) and OpenAI-compatible LLMs
+🧩	Created a 20-Demo Learning App	Interactive React 19 + TypeScript playground covering hooks, routing, context, and forms
+📚	Authored Interview Prep Content	35-question React/TypeScript section with "why it matters" notes per concept
+🎓 Education
+Degree	Institution	Year	Score
+Master of Computer Applications (MCA)	SRM University, Chennai	2025 - 2027	CGPA: 8.0/10
+Bachelor of Computer Applications (BCA)	Hindustan University, Chennai	2022 - 2025	CGPA: 7.3/10
+📖 Currently Learning
+🧱 AWS         → Lambda, RDS, IAM deep-dive, serverless architecture
+🐳 Docker      → Multi-container orchestration
+🤖 LLM Apps    → Advanced RAG patterns, agentic workflows
+🗄️ Databases   → Query optimization & indexing strategies
+
